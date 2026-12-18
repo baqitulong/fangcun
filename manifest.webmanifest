@@ -1,0 +1,24 @@
+{
+  "name": "方寸 · 四象限纸笺",
+  "short_name": "方寸",
+  "description": "宣纸手账风四象限待办，支持落印进纸与焚烬、碎纸、撕毁销毁仪式。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F3EFE6",
+  "theme_color": "#F3EFE6",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "./apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
